@@ -1,49 +1,136 @@
+/* Same font outlines as the original TTF files, compressed as WOFF2. */
+
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(font-0.ttf) format('truetype');
+  src: url(font-0.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(font-1.ttf) format('truetype');
+  src: url(font-1.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(font-2.ttf) format('truetype');
+  src: url(font-2.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(font-3.ttf) format('truetype');
+  src: url(font-3.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Oswald';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(font-4.ttf) format('truetype');
+  src: url(font-4.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Oswald';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(font-5.ttf) format('truetype');
+  src: url(font-5.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Oswald';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(font-6.ttf) format('truetype');
+  src: url(font-6.woff2) format('woff2');
+}
+
+/* Arial fallbacks match average glyph widths and vertical metrics to reduce font-swap movement. */
+
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  font-style: normal;
+  font-weight: 400;
+  size-adjust: 98.638%;
+  ascent-override: 108.072%;
+  descent-override: 30.414%;
+  line-gap-override: 0.000%;
+}
+
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  font-style: normal;
+  font-weight: 500;
+  size-adjust: 100.287%;
+  ascent-override: 106.295%;
+  descent-override: 29.914%;
+  line-gap-override: 0.000%;
+}
+
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  font-style: normal;
+  font-weight: 600;
+  size-adjust: 95.841%;
+  ascent-override: 111.226%;
+  descent-override: 31.302%;
+  line-gap-override: 0.000%;
+}
+
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  font-style: normal;
+  font-weight: 700;
+  size-adjust: 97.374%;
+  ascent-override: 109.475%;
+  descent-override: 30.809%;
+  line-gap-override: 0.000%;
+}
+
+@font-face {
+  font-family: 'Oswald Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  font-style: normal;
+  font-weight: 500;
+  size-adjust: 78.002%;
+  ascent-override: 152.945%;
+  descent-override: 37.050%;
+  line-gap-override: 0.000%;
+}
+
+@font-face {
+  font-family: 'Oswald Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  font-style: normal;
+  font-weight: 600;
+  size-adjust: 80.104%;
+  ascent-override: 148.932%;
+  descent-override: 36.078%;
+  line-gap-override: 0.000%;
+}
+
+@font-face {
+  font-family: 'Oswald Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  font-style: normal;
+  font-weight: 700;
+  size-adjust: 81.795%;
+  ascent-override: 145.852%;
+  descent-override: 35.332%;
+  line-gap-override: 0.000%;
 }
