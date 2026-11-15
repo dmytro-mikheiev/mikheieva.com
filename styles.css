@@ -116,7 +116,6 @@
 .language-switch a[aria-current="page"]{background:#edf0f5}
 .language-switch a:hover{background:#f4ebee;opacity:1}
 .language-flag{display:block;width:17px;height:12px;flex:none;overflow:hidden;box-shadow:0 0 0 1px #00000012}
-.language-divider{font-size:10px;color:#a5a5ad}
 footer{display:grid;grid-template-columns:1fr auto auto;gap:14px;padding-block:20px}
 footer>.language-switch{grid-column:1/-1;grid-row:2;justify-self:start}
 footer>a:last-child{grid-column:3;grid-row:1}
