@@ -107,3 +107,19 @@
 .contact-arrow{display:inline-flex;align-items:center}
 
 @media(max-width:359px){.name{font-size:64px}.hero-asterisk{width:32px;height:32px}}
+
+/* Both pages offer the same explicit, keyboard-accessible language links. */
+.header{gap:12px}
+.header-actions{display:flex;align-items:center;gap:18px}
+.language-switch{display:inline-flex;align-items:center;gap:1px;flex:none;padding:2px;border:1px solid var(--line);border-radius:6px;color:var(--navy)}
+.header .language-switch a,footer .language-switch a{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:49px;min-height:44px;padding:4px;font-size:10px;line-height:1;font-weight:600;letter-spacing:.4px;color:var(--navy);border-radius:3px}
+.language-switch a[aria-current="page"]{background:#edf0f5}
+.language-switch a:hover{background:#f4ebee;opacity:1}
+.language-flag{display:block;width:17px;height:12px;flex:none;overflow:hidden;box-shadow:0 0 0 1px #00000012}
+.language-divider{font-size:10px;color:#a5a5ad}
+footer{display:grid;grid-template-columns:1fr auto auto;gap:14px;padding-block:20px}
+footer>.language-switch{grid-column:1/-1;grid-row:2;justify-self:start}
+footer>a:last-child{grid-column:3;grid-row:1}
+@media(min-width:700px){footer{grid-template-columns:1fr auto auto auto;min-height:100px}footer>.language-switch{grid-row:1;grid-column:3}footer>a:last-child{grid-column:4}.header-actions{gap:28px}}
+@media(max-width:699px){html[lang="en"] .name{font-size:64px;letter-spacing:-2px}}
+@media(max-width:359px){.header-actions{gap:10px}.header-contact{font-size:7.5px;letter-spacing:1px}.header-contact span{margin-left:7px}.header .language-switch a{min-width:44px;gap:4px}.language-flag{width:15px;height:10px}html[lang="en"] .name{font-size:52px}}
