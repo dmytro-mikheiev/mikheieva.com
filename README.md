@@ -14,7 +14,7 @@ GitHub Pages deploys `main` from the repository root. `CNAME` sets `mikheieva.co
 
 For local preview, run `python3 -m http.server 8765` from this directory. Open http://127.0.0.1:8765/ or http://127.0.0.1:8765/en/.
 
-Contact links use the supplied email, LinkedIn and Telegram destinations. WhatsApp links directly to https://wa.me/351967292476.
+Contact links use the supplied email, LinkedIn and Telegram destinations. WhatsApp links directly to https://wa.me/36308736186.
 
 Content source: https://app.notion.com/p/4123d5e0169d80f9ae8cdca12a7399d4 (read 15 November 2026).
 Visual reference: https://www.raulmermans.com/en/.
